@@ -1,0 +1,26 @@
+:root {
+  --color-background: 0 0 0;
+  --color-foreground: 250 250 250;
+  --color-muted: 163 163 163;
+  --color-border: 38 38 38;
+  --color-surface: 23 23 23;
+  --color-accent: 59 130 246;
+  --color-danger: 239 68 68;
+
+  --space-3xs: 0.125rem;
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 2.5rem;
+  --space-3xl: 3rem;
+
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 9999px;
+
+  --max-width-feed: 36rem;
+}
